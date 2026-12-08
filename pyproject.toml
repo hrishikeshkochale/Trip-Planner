@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "trip-planner"
+version = "3.0.0"
+description = "Plan a trip to anywhere: flights, hotels, famous places, routes, weather, car rental and a budget that fits"
+readme = "README.md"
+authors = [{ name = "Hrishikesh Kochale" }]
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+app = ["streamlit>=1.40", "pandas>=2.0", "pydeck>=0.9"]
+ai = ["anthropic>=0.40"]
+dev = ["pytest>=8", "streamlit>=1.40", "pandas>=2.0", "pydeck>=0.9"]
+
+[project.scripts]
+trip-planner = "trip_planner.cli:main"
+trip-planner-app = "trip_planner.app:run"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+trip_planner = ["data/*.csv", "data/demo/*.json"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

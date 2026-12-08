@@ -1,0 +1,862 @@
+{
+  "request": {
+    "origin": "New York",
+    "destination": "Paris",
+    "start": "2026-12-14",
+    "end": "2026-12-19",
+    "adults": 2,
+    "children": 0,
+    "budget": 5200.0,
+    "currency": "USD",
+    "interests": [
+      "landmarks",
+      "museums",
+      "history"
+    ],
+    "pace": "balanced",
+    "style": "moderate",
+    "radius_km": 8.0,
+    "cabin": "economy",
+    "nonstop_only": false,
+    "search_flights": true,
+    "search_hotels": true,
+    "rent_car": false,
+    "car_per_day": null,
+    "litres_per_100km": 7.0,
+    "fuel_price": null,
+    "food_per_day": null,
+    "transport_per_day": null,
+    "activities_per_day": null,
+    "restaurants": true
+  },
+  "origin": {
+    "name": "New York",
+    "country": "United States",
+    "country_code": "US",
+    "region": "New York",
+    "lat": 40.71427,
+    "lon": -74.00597,
+    "timezone": "America/New_York",
+    "population": 8804190
+  },
+  "destination": {
+    "name": "Paris",
+    "country": "France",
+    "country_code": "FR",
+    "region": "Île-de-France Region",
+    "lat": 48.85341,
+    "lon": 2.3488,
+    "timezone": "Europe/Paris",
+    "population": 2138551
+  },
+  "origin_airports": [
+    {
+      "iata": "LGA",
+      "name": "LaGuardia Airport",
+      "kind": "large",
+      "lat": 40.7772,
+      "lon": -73.8726,
+      "city": "New York",
+      "country": "US",
+      "distance_km": 13.2
+    },
+    {
+      "iata": "EWR",
+      "name": "Newark Liberty International Airport",
+      "kind": "large",
+      "lat": 40.6894,
+      "lon": -74.17055,
+      "city": "Newark",
+      "country": "US",
+      "distance_km": 14.1
+    },
+    {
+      "iata": "JFK",
+      "name": "John F. Kennedy International Airport",
+      "kind": "large",
+      "lat": 40.63945,
+      "lon": -73.77932,
+      "city": "New York",
+      "country": "US",
+      "distance_km": 20.8
+    }
+  ],
+  "destination_airports": [
+    {
+      "iata": "ORY",
+      "name": "Paris-Orly Airport",
+      "kind": "large",
+      "lat": 48.7295,
+      "lon": 2.35896,
+      "city": "Paris (Orly, Val-de-Marne)",
+      "country": "FR",
+      "distance_km": 13.8
+    },
+    {
+      "iata": "CDG",
+      "name": "Charles de Gaulle International Airport",
+      "kind": "large",
+      "lat": 49.00896,
+      "lon": 2.55412,
+      "city": "Paris (Roissy-en-France, Val-d'Oise)",
+      "country": "FR",
+      "distance_km": 22.9
+    },
+    {
+      "iata": "BVA",
+      "name": "Beauvais-Tillé airport",
+      "kind": "large",
+      "lat": 49.4544,
+      "lon": 2.11278,
+      "city": "Beauvais",
+      "country": "FR",
+      "distance_km": 69.0
+    }
+  ],
+  "weather": {
+    "kind": "forecast",
+    "note": "Open-Meteo daily forecast",
+    "days": [
+      {
+        "day": "2026-12-14",
+        "t_max": 10.8,
+        "t_min": 7.1,
+        "precip_mm": 5.72,
+        "rain_chance": 50,
+        "summary": "Light rain",
+        "sunrise": "08:36",
+        "sunset": "16:53"
+      },
+      {
+        "day": "2026-12-15",
+        "t_max": 8.1,
+        "t_min": 3.2,
+        "precip_mm": 0.52,
+        "rain_chance": 13,
+        "summary": "Light rain",
+        "sunrise": "08:37",
+        "sunset": "16:54"
+      },
+      {
+        "day": "2026-12-16",
+        "t_max": 7.1,
+        "t_min": 3,
+        "precip_mm": 0,
+        "rain_chance": 23,
+        "summary": "Overcast",
+        "sunrise": "08:37",
+        "sunset": "16:54"
+      },
+      {
+        "day": "2026-12-17",
+        "t_max": 7.7,
+        "t_min": 2.9,
+        "precip_mm": 1.2,
+        "rain_chance": 25,
+        "summary": "Light drizzle",
+        "sunrise": "08:38",
+        "sunset": "16:54"
+      },
+      {
+        "day": "2026-12-18",
+        "t_max": 9.8,
+        "t_min": 3.3,
+        "precip_mm": 4.8,
+        "rain_chance": 38,
+        "summary": "Drizzle",
+        "sunrise": "08:39",
+        "sunset": "16:54"
+      }
+    ]
+  },
+  "flight": {
+    "price": 1290.0,
+    "total_minutes": 440,
+    "legs": [
+      {
+        "airline": "Example Air",
+        "number": "EX 57",
+        "origin": "EWR",
+        "destination": "CDG",
+        "depart": "2026-12-14 21:00",
+        "arrive": "2026-12-15 10:20",
+        "minutes": 440,
+        "aircraft": "Boeing 787",
+        "legroom": "31 in"
+      }
+    ],
+    "layovers": [],
+    "best": true,
+    "co2_kg": 398,
+    "co2_vs_typical_pct": -7,
+    "departure_token": "demo-out-ex57",
+    "booking_token": "",
+    "stops": 0,
+    "airlines": "Example Air",
+    "route": "EWR > CDG",
+    "duration": "7h 20m"
+  },
+  "return_flight": {
+    "price": 1460.0,
+    "total_minutes": 515,
+    "legs": [
+      {
+        "airline": "Demo Airways",
+        "number": "DA 101",
+        "origin": "CDG",
+        "destination": "JFK",
+        "depart": "2026-12-19 10:30",
+        "arrive": "2026-12-19 13:05",
+        "minutes": 515,
+        "aircraft": "Boeing 777",
+        "legroom": "32 in"
+      }
+    ],
+    "layovers": [],
+    "best": true,
+    "co2_kg": 440,
+    "co2_vs_typical_pct": -1,
+    "departure_token": "",
+    "booking_token": "demo-booking-da101",
+    "stops": 0,
+    "airlines": "Demo Airways",
+    "route": "CDG > JFK",
+    "duration": "8h 35m"
+  },
+  "hotel": {
+    "name": "Demo Suites Opera",
+    "kind": "hotel",
+    "lat": 48.8718,
+    "lon": 2.3323,
+    "nightly": 236.0,
+    "total": 944.0,
+    "rating": 4.5,
+    "reviews": 2310,
+    "stars": 4,
+    "amenities": [
+      "Free Wi-Fi",
+      "Fitness centre",
+      "Bar",
+      "Air conditioning"
+    ],
+    "free_cancellation": true,
+    "nearby": [
+      "Palais Garnier (3 min walking)",
+      "Louvre Museum (15 min walking)"
+    ],
+    "link": "",
+    "image": "",
+    "property_token": "demo-demo-suites-opera"
+  },
+  "days": [
+    {
+      "date": "2026-12-14",
+      "title": "Mon 14 Dec",
+      "capacity_h": 0.0,
+      "lunch": "",
+      "stops": [],
+      "notes": [
+        "Fly EWR 21:00 (Example Air EX 57)"
+      ],
+      "route": null,
+      "weather": {
+        "day": "2026-12-14",
+        "t_max": 10.8,
+        "t_min": 7.1,
+        "precip_mm": 5.72,
+        "rain_chance": 50,
+        "summary": "Light rain",
+        "sunrise": "08:36",
+        "sunset": "16:53"
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Tue 15 Dec",
+      "capacity_h": 5.1,
+      "lunch": "12:10 to 13:10",
+      "stops": [
+        {
+          "name": "Louvre Museum",
+          "category": "museums",
+          "arrive": "13:10",
+          "leave": "16:10",
+          "travel_min": 18,
+          "mode": "walk",
+          "lat": 48.86111,
+          "lon": 2.33583,
+          "wikipedia": "https://en.wikipedia.org/wiki/Louvre",
+          "description": "art and archeology museum in Paris, France"
+        }
+      ],
+      "notes": [
+        "Land CDG 10:20, then to the hotel"
+      ],
+      "route": {
+        "profile": "foot",
+        "distance_km": 2.67,
+        "duration_min": 35.6,
+        "estimated": false,
+        "legs": [
+          [
+            1.34,
+            17.8
+          ],
+          [
+            1.34,
+            17.8
+          ]
+        ]
+      },
+      "weather": {
+        "day": "2026-12-15",
+        "t_max": 8.1,
+        "t_min": 3.2,
+        "precip_mm": 0.52,
+        "rain_chance": 13,
+        "summary": "Light rain",
+        "sunrise": "08:37",
+        "sunset": "16:54"
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Wed 16 Dec",
+      "capacity_h": 7.5,
+      "lunch": "12:34 to 13:34",
+      "stops": [
+        {
+          "name": "place de la Concorde",
+          "category": "landmarks",
+          "arrive": "09:47",
+          "leave": "10:47",
+          "travel_min": 17,
+          "mode": "walk",
+          "lat": 48.86563,
+          "lon": 2.32124,
+          "wikipedia": "https://en.wikipedia.org/wiki/Place_de_la_Concorde",
+          "description": "square in the 8th arrondissement of Paris, France"
+        },
+        {
+          "name": "Eiffel Tower",
+          "category": "landmarks",
+          "arrive": "11:03",
+          "leave": "12:03",
+          "travel_min": 17,
+          "mode": "transit",
+          "lat": 48.8583,
+          "lon": 2.29448,
+          "wikipedia": "https://en.wikipedia.org/wiki/Eiffel_Tower",
+          "description": "tower located on the Champ de Mars in Paris, France"
+        },
+        {
+          "name": "Arc de Triomphe",
+          "category": "landmarks",
+          "arrive": "13:34",
+          "leave": "14:34",
+          "travel_min": 30,
+          "mode": "walk",
+          "lat": 48.87378,
+          "lon": 2.29504,
+          "wikipedia": "https://en.wikipedia.org/wiki/Arc_de_Triomphe",
+          "description": "triumphal arch in Paris"
+        },
+        {
+          "name": "avenue des Champs-Élysées",
+          "category": "landmarks",
+          "arrive": "14:48",
+          "leave": "15:48",
+          "travel_min": 15,
+          "mode": "walk",
+          "lat": 48.86967,
+          "lon": 2.30786,
+          "wikipedia": "https://en.wikipedia.org/wiki/Champs-%C3%89lys%C3%A9es",
+          "description": "avenue in Paris, France"
+        }
+      ],
+      "notes": [],
+      "route": {
+        "profile": "foot",
+        "distance_km": 9.38,
+        "duration_min": 125.1,
+        "estimated": false,
+        "legs": [
+          [
+            1.26,
+            16.8
+          ],
+          [
+            2.58,
+            34.3
+          ],
+          [
+            2.26,
+            30.1
+          ],
+          [
+            1.11,
+            14.9
+          ],
+          [
+            2.17,
+            29.0
+          ]
+        ]
+      },
+      "weather": {
+        "day": "2026-12-16",
+        "t_max": 7.1,
+        "t_min": 3,
+        "precip_mm": 0,
+        "rain_chance": 23,
+        "summary": "Overcast",
+        "sunrise": "08:37",
+        "sunset": "16:54"
+      }
+    },
+    {
+      "date": "2026-12-17",
+      "title": "Thu 17 Dec",
+      "capacity_h": 7.5,
+      "lunch": "13:21 to 14:21",
+      "stops": [
+        {
+          "name": "Musée d'Orsay",
+          "category": "museums",
+          "arrive": "09:54",
+          "leave": "12:54",
+          "travel_min": 24,
+          "mode": "walk",
+          "lat": 48.85997,
+          "lon": 2.32653,
+          "wikipedia": "https://en.wikipedia.org/wiki/Mus%C3%A9e_d%27Orsay",
+          "description": "art museum in Paris, France"
+        },
+        {
+          "name": "Luxembourg Palace",
+          "category": "history",
+          "arrive": "14:21",
+          "leave": "15:51",
+          "travel_min": 27,
+          "mode": "walk",
+          "lat": 48.84833,
+          "lon": 2.3375,
+          "wikipedia": "https://en.wikipedia.org/wiki/Luxembourg_Palace",
+          "description": "seat of the French Senate"
+        },
+        {
+          "name": "Panthéon",
+          "category": "religious",
+          "arrive": "16:02",
+          "leave": "16:47",
+          "travel_min": 12,
+          "mode": "walk",
+          "lat": 48.8462,
+          "lon": 2.34611,
+          "wikipedia": "https://en.wikipedia.org/wiki/Panth%C3%A9on",
+          "description": "mausoleum in Paris for the most distinguished French people"
+        }
+      ],
+      "notes": [],
+      "route": {
+        "profile": "foot",
+        "distance_km": 8.36,
+        "duration_min": 111.5,
+        "estimated": false,
+        "legs": [
+          [
+            1.8,
+            24.0
+          ],
+          [
+            2.01,
+            26.8
+          ],
+          [
+            0.87,
+            11.7
+          ],
+          [
+            3.68,
+            49.1
+          ]
+        ]
+      },
+      "weather": {
+        "day": "2026-12-17",
+        "t_max": 7.7,
+        "t_min": 2.9,
+        "precip_mm": 1.2,
+        "rain_chance": 25,
+        "summary": "Light drizzle",
+        "sunrise": "08:38",
+        "sunset": "16:54"
+      }
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Fri 18 Dec",
+      "capacity_h": 7.5,
+      "lunch": "12:44 to 13:44",
+      "stops": [
+        {
+          "name": "Père Lachaise Cemetery",
+          "category": "history",
+          "arrive": "09:55",
+          "leave": "11:25",
+          "travel_min": 25,
+          "mode": "transit",
+          "lat": 48.86111,
+          "lon": 2.39417,
+          "wikipedia": "https://en.wikipedia.org/wiki/P%C3%A8re_Lachaise_Cemetery",
+          "description": "cemetery in Paris, France"
+        },
+        {
+          "name": "Notre-Dame de Paris",
+          "category": "religious",
+          "arrive": "11:46",
+          "leave": "12:31",
+          "travel_min": 22,
+          "mode": "transit",
+          "lat": 48.853,
+          "lon": 2.3498,
+          "wikipedia": "https://en.wikipedia.org/wiki/Notre-Dame_de_Paris",
+          "description": "cathedral in Paris"
+        },
+        {
+          "name": "Centre Georges Pompidou",
+          "category": "museums",
+          "arrive": "13:44",
+          "leave": "16:14",
+          "travel_min": 12,
+          "mode": "walk",
+          "lat": 48.86064,
+          "lon": 2.35224,
+          "wikipedia": "https://en.wikipedia.org/wiki/Centre_Pompidou",
+          "description": "national cultural center of contemporary art in Paris, France (use Q125769482 for the public institution managing the center)"
+        }
+      ],
+      "notes": [
+        "Rain likely: indoor sights were given to this day where possible."
+      ],
+      "route": {
+        "profile": "foot",
+        "distance_km": 12.35,
+        "duration_min": 164.7,
+        "estimated": false,
+        "legs": [
+          [
+            5.05,
+            67.3
+          ],
+          [
+            4.08,
+            54.5
+          ],
+          [
+            0.92,
+            12.2
+          ],
+          [
+            2.3,
+            30.7
+          ]
+        ]
+      },
+      "weather": {
+        "day": "2026-12-18",
+        "t_max": 9.8,
+        "t_min": 3.3,
+        "precip_mm": 4.8,
+        "rain_chance": 38,
+        "summary": "Drizzle",
+        "sunrise": "08:39",
+        "sunset": "16:54"
+      }
+    },
+    {
+      "date": "2026-12-19",
+      "title": "Sat 19 Dec",
+      "capacity_h": 0.0,
+      "lunch": "",
+      "stops": [],
+      "notes": [
+        "Fly home CDG 10:30 (Demo Airways DA 101); be at the airport by 07:30"
+      ],
+      "route": null,
+      "weather": null
+    }
+  ],
+  "extras": [
+    {
+      "qid": "Q1538826",
+      "name": "Musée des Arts et Métiers",
+      "description": "science and technology museum located in Paris, France",
+      "lat": 48.86611,
+      "lon": 2.35528,
+      "sitelinks": 53,
+      "category": "museums",
+      "interests": [
+        "museums"
+      ],
+      "wikipedia": "https://en.wikipedia.org/wiki/Mus%C3%A9e_des_Arts_et_M%C3%A9tiers",
+      "image": "Musée des Arts et Métiers 337.jpg",
+      "distance_km": 1.49,
+      "score": 9.271,
+      "weight": 1.0
+    },
+    {
+      "qid": "Q329948",
+      "name": "Palais-Royal",
+      "description": "palace and an associated garden located in the 1st arrondissement of Paris",
+      "lat": 48.86333,
+      "lon": 2.33694,
+      "sitelinks": 51,
+      "category": "history",
+      "interests": [
+        "history"
+      ],
+      "wikipedia": "https://en.wikipedia.org/wiki/Palais-Royal",
+      "image": "Conseil d'Etat Paris WA.jpg",
+      "distance_km": 1.4,
+      "score": 9.145,
+      "weight": 1.0
+    },
+    {
+      "qid": "Q188977",
+      "name": "Les Invalides",
+      "description": "building complex in Paris, France",
+      "lat": 48.855,
+      "lon": 2.3125,
+      "sitelinks": 57,
+      "category": "landmarks",
+      "interests": [
+        "landmarks"
+      ],
+      "wikipedia": "https://en.wikipedia.org/wiki/Les_Invalides",
+      "image": "Hôtel des Invalides - 20150801 16h09 (10630).jpg",
+      "distance_km": 2.66,
+      "score": 8.978,
+      "weight": 1.0
+    },
+    {
+      "qid": "Q457318",
+      "name": "Grand Palais",
+      "description": "museum in Paris, France",
+      "lat": 48.86611,
+      "lon": 2.3125,
+      "sitelinks": 51,
+      "category": "museums",
+      "interests": [
+        "museums"
+      ],
+      "wikipedia": "https://en.wikipedia.org/wiki/Grand_Palais",
+      "image": "Grand Palais, Paris 13 March 2019.jpg",
+      "distance_km": 3.01,
+      "score": 8.327,
+      "weight": 1.0
+    },
+    {
+      "qid": "Q272208",
+      "name": "Montparnasse Cemetery",
+      "description": "cemetery in the Montparnasse quarter of Paris, France",
+      "lat": 48.83778,
+      "lon": 2.32833,
+      "sitelinks": 47,
+      "category": "history",
+      "interests": [
+        "history"
+      ],
+      "wikipedia": "https://en.wikipedia.org/wiki/Montparnasse_Cemetery",
+      "image": "Cimetière du Montparnasse, 3 boulevard Edgar-Quinet, Paris 14e.jpg",
+      "distance_km": 2.29,
+      "score": 8.327,
+      "weight": 1.0
+    },
+    {
+      "qid": "Q820892",
+      "name": "Petit Palais",
+      "description": "building housing the Museum of Fine Arts of the City of Paris",
+      "lat": 48.86603,
+      "lon": 2.31456,
+      "sitelinks": 48,
+      "category": "museums",
+      "interests": [
+        "museums"
+      ],
+      "wikipedia": "https://en.wikipedia.org/wiki/Petit_Palais",
+      "image": "Petit Palais Paris 2.jpg",
+      "distance_km": 2.87,
+      "score": 8.142,
+      "weight": 1.0
+    },
+    {
+      "qid": "Q190063",
+      "name": "Île de la Cité",
+      "description": "island in the river Seine, Paris, France",
+      "lat": 48.85472,
+      "lon": 2.3475,
+      "sitelinks": 60,
+      "category": "nature",
+      "interests": [
+        "nature"
+      ],
+      "wikipedia": "https://en.wikipedia.org/wiki/%C3%8Ele_de_la_Cit%C3%A9",
+      "image": "Paris Notre Dame DSC00732.jpg",
+      "distance_km": 0.17,
+      "score": 7.659,
+      "weight": 1.0
+    },
+    {
+      "qid": "Q193193",
+      "name": "Sainte Chapelle",
+      "description": "chapel in Paris, in France",
+      "lat": 48.85537,
+      "lon": 2.34503,
+      "sitelinks": 58,
+      "category": "religious",
+      "interests": [
+        "religious"
+      ],
+      "wikipedia": "https://en.wikipedia.org/wiki/Sainte-Chapelle",
+      "image": "Paris Sainte Chapelle East View 02.JPG",
+      "distance_km": 0.35,
+      "score": 7.442,
+      "weight": 1.0
+    }
+  ],
+  "transfer": {
+    "profile": "car",
+    "distance_km": 29.43,
+    "duration_min": 33.0,
+    "estimated": false,
+    "legs": [
+      [
+        29.43,
+        33.0
+      ]
+    ]
+  },
+  "rental_links": {},
+  "rental_desks": [],
+  "driving": null,
+  "restaurants": [
+    {
+      "name": "Sample Bistro du Coin",
+      "kind": "French restaurant",
+      "lat": 48.8541,
+      "lon": 2.3362,
+      "rating": 4.6,
+      "reviews": 1240,
+      "price": "€20–30",
+      "address": "Sample street 1, Paris",
+      "hours": "Open now",
+      "website": "",
+      "phone": ""
+    },
+    {
+      "name": "Demo Brasserie Saint-Michel",
+      "kind": "Brasserie",
+      "lat": 48.853,
+      "lon": 2.343,
+      "rating": 4.3,
+      "reviews": 3105,
+      "price": "€30–50",
+      "address": "Sample street 2, Paris",
+      "hours": "Open now",
+      "website": "",
+      "phone": ""
+    },
+    {
+      "name": "Example Crêperie",
+      "kind": "Creperie",
+      "lat": 48.8522,
+      "lon": 2.3391,
+      "rating": 4.5,
+      "reviews": 880,
+      "price": "€10–20",
+      "address": "Sample street 3, Paris",
+      "hours": "Open now",
+      "website": "",
+      "phone": ""
+    },
+    {
+      "name": "Sample Table Gastronomique",
+      "kind": "Fine dining restaurant",
+      "lat": 48.856,
+      "lon": 2.333,
+      "rating": 4.7,
+      "reviews": 410,
+      "price": "€100+",
+      "address": "Sample street 4, Paris",
+      "hours": "Open now",
+      "website": "",
+      "phone": ""
+    },
+    {
+      "name": "Demo Falafel Corner",
+      "kind": "Middle Eastern restaurant",
+      "lat": 48.857,
+      "lon": 2.359,
+      "rating": 4.4,
+      "reviews": 5200,
+      "price": "€1–10",
+      "address": "Sample street 5, Paris",
+      "hours": "Open now",
+      "website": "",
+      "phone": ""
+    }
+  ],
+  "local_currency": "EUR",
+  "budget": {
+    "currency": "USD",
+    "budget": 5200.0,
+    "total": 3476.0,
+    "remaining": 1724.0,
+    "fits": true,
+    "lines": [
+      {
+        "category": "Flights",
+        "amount": 1290.0,
+        "note": "Example Air, whole party, round trip",
+        "kind": "travel"
+      },
+      {
+        "category": "Hotel",
+        "amount": 944.0,
+        "note": "Demo Suites Opera, 4 nights",
+        "kind": "travel"
+      },
+      {
+        "category": "Food",
+        "amount": 700.0,
+        "note": "70 per person per day (moderate allowance)",
+        "kind": "daily"
+      },
+      {
+        "category": "Local transport",
+        "amount": 150.0,
+        "note": "15 per person per day",
+        "kind": "daily"
+      },
+      {
+        "category": "Sights and activities",
+        "amount": 300.0,
+        "note": "30 per person per day",
+        "kind": "daily"
+      },
+      {
+        "category": "Contingency",
+        "amount": 92.0,
+        "note": "8% of daily costs",
+        "kind": "contingency"
+      }
+    ],
+    "notes": [
+      "1,724 USD left after everything, including contingency."
+    ],
+    "reason": "Best balance of comfort and price for a moderate trip: Demo Suites Opera (4.5, 4-star); Example Air, nonstop, 7h 20m"
+  },
+  "warnings": [],
+  "sample_data": true
+}
