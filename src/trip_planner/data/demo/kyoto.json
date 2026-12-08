@@ -1,0 +1,2442 @@
+{
+ "name": "kyoto-places",
+ "recorded_on": "2026-12-07",
+ "note": "Real Wikidata and Open-Meteo responses recorded on 2026-12-07, trimmed to the top 60 items.",
+ "entries": [
+  {
+   "host": "geocoding-api.open-meteo.com",
+   "path": "/v1/search",
+   "params": {
+    "name": "Kyoto"
+   },
+   "body": {
+    "results": [
+     {
+      "id": 1857910,
+      "name": "Kyoto",
+      "latitude": 35.02107,
+      "longitude": 135.75385,
+      "elevation": 50,
+      "feature_code": "PPLA",
+      "country_code": "JP",
+      "timezone": "Asia/Tokyo",
+      "population": 1463723,
+      "country": "Japan",
+      "admin1": "Kyoto",
+      "admin2": "Kyōto",
+      "admin3": "Kamigyō Ku"
+     },
+     {
+      "id": 156100,
+      "name": "Kyoto",
+      "latitude": -2.05,
+      "longitude": 31.68333,
+      "elevation": 1314,
+      "feature_code": "PPL",
+      "country_code": "TZ",
+      "timezone": "Africa/Dar_es_Salaam",
+      "country": "Tanzania",
+      "admin1": "Kagera",
+      "admin2": "Muleba District Council",
+      "admin3": "Kimwani"
+     },
+     {
+      "id": 10629997,
+      "name": "Kyoto Heliport",
+      "latitude": 34.92141,
+      "longitude": 135.74231,
+      "elevation": 13,
+      "feature_code": "AIRH",
+      "country_code": "JP",
+      "timezone": "Asia/Tokyo",
+      "country": "Japan",
+      "admin1": "Kyoto",
+      "admin2": "Kyōto",
+      "admin3": "Fushimi-ku"
+     },
+     {
+      "id": 8125828,
+      "name": "Kyoto Imperial Palace",
+      "latitude": 35.02328,
+      "longitude": 135.76329,
+      "elevation": 53,
+      "feature_code": "PRK",
+      "country_code": "JP",
+      "timezone": "Asia/Tokyo",
+      "country": "Japan",
+      "admin1": "Kyoto",
+      "admin2": "Kyōto",
+      "admin3": "Kamigyō Ku"
+     }
+    ],
+    "generationtime_ms": 0.116586685
+   }
+  },
+  {
+   "host": "query.wikidata.org",
+   "path": "/sparql",
+   "params": {
+    "query": "*Point(135.75385 35.02107)*"
+   },
+   "body": {
+    "head": {
+     "vars": [
+      "item",
+      "itemLabel",
+      "itemDescription",
+      "lat",
+      "lon",
+      "sitelinks",
+      "article",
+      "image",
+      "types"
+     ]
+    },
+    "results": {
+     "bindings": [
+      {
+       "item": {
+        "type": "uri",
+        "value": "http://www.wikidata.org/entity/Q34600"
+       },
+       "itemLabel": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "Kyoto"
+       },
+       "lat": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#double",
+        "type": "literal",
+        "value": "35.01161"
+       },
+       "lon": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#double",
+        "type": "literal",
+        "value": "135.76811"
+       },
+       "sitelinks": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+        "type": "literal",
+        "value": "260"
+       },
+       "types": {
+        "type": "literal",
+        "value": "former national capital|prefectural capital of Japan|city for international conferences and tourism|city designated by government ordinance|big city|tourist destination|college town|city of Japan"
+       },
+       "itemDescription": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "city in the Kyōto Prefecture, Japan"
+       },
+       "article": {
+        "type": "uri",
+        "value": "https://en.wikipedia.org/wiki/Kyoto"
+       }
+      },
+      {
+       "item": {
+        "type": "uri",
+        "value": "http://www.wikidata.org/entity/Q120730"
+       },
+       "itemLabel": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "Kyoto Prefecture"
+       },
+       "lat": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#double",
+        "type": "literal",
+        "value": "35.02103"
+       },
+       "lon": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#double",
+        "type": "literal",
+        "value": "135.75558"
+       },
+       "sitelinks": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+        "type": "literal",
+        "value": "107"
+       },
+       "types": {
+        "type": "literal",
+        "value": "fu|prefecture of Japan"
+       },
+       "itemDescription": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "prefecture of Japan"
+       },
+       "article": {
+        "type": "uri",
+        "value": "https://en.wikipedia.org/wiki/Kyoto_Prefecture"
+       }
+      },
+      {
+       "item": {
+        "type": "uri",
+        "value": "http://www.wikidata.org/entity/Q336264"
+       },
+       "itemLabel": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "Kyoto University"
+       },
+       "lat": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#double",
+        "type": "literal",
+        "value": "35.02621"
+       },
+       "lon": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#double",
+        "type": "literal",
+        "value": "135.78084"
+       },
+       "sitelinks": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+        "type": "literal",
+        "value": "85"
+       },
+       "types": {
+        "type": "literal",
+        "value": "academic publisher|comprehensive university|national university|university"
+       },
+       "itemDescription": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "national university located in Kyoto, Japan"
+       },
+       "article": {
+        "type": "uri",
+        "value": "https://en.wikipedia.org/wiki/Kyoto_University"
+       }
+      },
+      {
+       "item": {
+        "type": "uri",
+        "value": "http://www.wikidata.org/entity/Q221716"
+       },
+       "itemLabel": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "Kiyomizu-dera"
+       },
+       "lat": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#double",
+        "type": "literal",
+        "value": "34.99483"
+       },
+       "lon": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#double",
+        "type": "literal",
+        "value": "135.785"
+       },
+       "sitelinks": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+        "type": "literal",
+        "value": "77"
+       },
+       "types": {
+        "type": "literal",
+        "value": "Buddhist temple"
+       },
+       "itemDescription": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "Buddhist temple in Higashiyama-ku, Kyoto"
+       },
+       "article": {
+        "type": "uri",
+        "value": "https://en.wikipedia.org/wiki/Kiyomizu-dera"
+       }
+      },
+      {
+       "item": {
+        "type": "uri",
+        "value": "http://www.wikidata.org/entity/Q202907"
+       },
+       "itemLabel": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "Otsu"
+       },
+       "lat": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#double",
+        "type": "literal",
+        "value": "35.01779"
+       },
+       "lon": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#double",
+        "type": "literal",
+        "value": "135.85481"
+       },
+       "sitelinks": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+        "type": "literal",
+        "value": "70"
+       },
+       "types": {
+        "type": "literal",
+        "value": "prefectural capital of Japan|core city of Japan|big city|satellite city"
+       },
+       "itemDescription": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "city of Shiga Prefecture, Japan"
+       },
+       "article": {
+        "type": "uri",
+        "value": "https://en.wikipedia.org/wiki/%C5%8Ctsu"
+       }
+      },
+      {
+       "item": {
+        "type": "uri",
+        "value": "http://www.wikidata.org/entity/Q270983"
+       },
+       "itemLabel": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "Kinkaku-ji Temple"
+       },
+       "lat": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#double",
+        "type": "literal",
+        "value": "35.0395"
+       },
+       "lon": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#double",
+        "type": "literal",
+        "value": "135.7285"
+       },
+       "sitelinks": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+        "type": "literal",
+        "value": "61"
+       },
+       "types": {
+        "type": "literal",
+        "value": "Buddhist temple|Japanese garden"
+       },
+       "itemDescription": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "Zen Buddhist temple in Kyoto, Japan"
+       },
+       "article": {
+        "type": "uri",
+        "value": "https://en.wikipedia.org/wiki/Kinkaku-ji"
+       }
+      },
+      {
+       "item": {
+        "type": "uri",
+        "value": "http://www.wikidata.org/entity/Q1197771"
+       },
+       "itemLabel": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "Fushimi-ku"
+       },
+       "lat": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#double",
+        "type": "literal",
+        "value": "34.93556"
+       },
+       "lon": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#double",
+        "type": "literal",
+        "value": "135.76139"
+       },
+       "sitelinks": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+        "type": "literal",
+        "value": "57"
+       },
+       "types": {
+        "type": "literal",
+        "value": "ward of Japan"
+       },
+       "itemDescription": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "ward of Kyoto"
+       },
+       "article": {
+        "type": "uri",
+        "value": "https://en.wikipedia.org/wiki/Fushimi-ku"
+       }
+      },
+      {
+       "item": {
+        "type": "uri",
+        "value": "http://www.wikidata.org/entity/Q714828"
+       },
+       "itemLabel": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "Fushimi Inari-taisha"
+       },
+       "lat": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#double",
+        "type": "literal",
+        "value": "34.9672"
+       },
+       "lon": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#double",
+        "type": "literal",
+        "value": "135.77339"
+       },
+       "sitelinks": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+        "type": "literal",
+        "value": "41"
+       },
+       "types": {
+        "type": "literal",
+        "value": "taisha|Shrines receiving Tsukinami-sai and Niiname-sai offerings|Shikinaisha|Shikinai Supershrine|Shinto shrine|Inari shrine"
+       },
+       "itemDescription": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "Shinto shrines in Kyoto, Japan"
+       },
+       "article": {
+        "type": "uri",
+        "value": "https://en.wikipedia.org/wiki/Fushimi_Inari-taisha"
+       }
+      },
+      {
+       "item": {
+        "type": "uri",
+        "value": "http://www.wikidata.org/entity/Q874027"
+       },
+       "itemLabel": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "Historic Monuments of Ancient Kyoto"
+       },
+       "lat": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#double",
+        "type": "literal",
+        "value": "35.06028"
+       },
+       "lon": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#double",
+        "type": "literal",
+        "value": "135.75278"
+       },
+       "sitelinks": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+        "type": "literal",
+        "value": "41"
+       },
+       "types": {
+        "type": "literal",
+        "value": "group of structures or buildings|cultural heritage"
+       },
+       "itemDescription": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "World Heritage Site in Kyoto, Uji and Ōtsu, Japan"
+       },
+       "article": {
+        "type": "uri",
+        "value": "https://en.wikipedia.org/wiki/Historic_Monuments_of_Ancient_Kyoto_(Kyoto,_Uji_and_Otsu_Cities)"
+       }
+      },
+      {
+       "item": {
+        "type": "uri",
+        "value": "http://www.wikidata.org/entity/Q850640"
+       },
+       "itemLabel": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "Mukō-shi"
+       },
+       "lat": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#double",
+        "type": "literal",
+        "value": "34.94872"
+       },
+       "lon": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#double",
+        "type": "literal",
+        "value": "135.69828"
+       },
+       "sitelinks": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+        "type": "literal",
+        "value": "40"
+       },
+       "types": {
+        "type": "literal",
+        "value": "city of Japan"
+       },
+       "itemDescription": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "city in Kyoto Prefecture, Japan"
+       },
+       "article": {
+        "type": "uri",
+        "value": "https://en.wikipedia.org/wiki/Muk%C5%8D"
+       }
+      },
+      {
+       "item": {
+        "type": "uri",
+        "value": "http://www.wikidata.org/entity/Q748040"
+       },
+       "itemLabel": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "Mount Hiei"
+       },
+       "lat": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#double",
+        "type": "literal",
+        "value": "35.06667"
+       },
+       "lon": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#double",
+        "type": "literal",
+        "value": "135.83833"
+       },
+       "sitelinks": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+        "type": "literal",
+        "value": "39"
+       },
+       "types": {
+        "type": "literal",
+        "value": "sangō|hometown Fuji|sacred mountain|mountain"
+       },
+       "itemDescription": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "mountain in Kyōto, Kyōto prefefecture and Ōtsu, Shiga Prefectures, Japan"
+       },
+       "article": {
+        "type": "uri",
+        "value": "https://en.wikipedia.org/wiki/Mount_Hiei"
+       }
+      },
+      {
+       "item": {
+        "type": "uri",
+        "value": "http://www.wikidata.org/entity/Q1203862"
+       },
+       "itemLabel": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "Higashiyama-ku"
+       },
+       "lat": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#double",
+        "type": "literal",
+        "value": "34.99694"
+       },
+       "lon": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#double",
+        "type": "literal",
+        "value": "135.77639"
+       },
+       "sitelinks": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+        "type": "literal",
+        "value": "39"
+       },
+       "types": {
+        "type": "literal",
+        "value": "ward of Japan"
+       },
+       "itemDescription": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "ward of Kyoto"
+       },
+       "article": {
+        "type": "uri",
+        "value": "https://en.wikipedia.org/wiki/Higashiyama-ku"
+       }
+      },
+      {
+       "item": {
+        "type": "uri",
+        "value": "http://www.wikidata.org/entity/Q2859566"
+       },
+       "itemLabel": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "Arashiyama"
+       },
+       "lat": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#double",
+        "type": "literal",
+        "value": "35.00958"
+       },
+       "lon": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#double",
+        "type": "literal",
+        "value": "135.66639"
+       },
+       "sitelinks": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+        "type": "literal",
+        "value": "37"
+       },
+       "types": {
+        "type": "literal",
+        "value": "neighborhood|mountain"
+       },
+       "itemDescription": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "human settlement in Japan"
+       },
+       "article": {
+        "type": "uri",
+        "value": "https://en.wikipedia.org/wiki/Arashiyama"
+       }
+      },
+      {
+       "item": {
+        "type": "uri",
+        "value": "http://www.wikidata.org/entity/Q826021"
+       },
+       "itemLabel": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "Kenmu Restoration"
+       },
+       "lat": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#double",
+        "type": "literal",
+        "value": "35"
+       },
+       "lon": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#double",
+        "type": "literal",
+        "value": "135.76667"
+       },
+       "sitelinks": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+        "type": "literal",
+        "value": "37"
+       },
+       "types": {
+        "type": "literal",
+        "value": "historical period|historical country|organization"
+       },
+       "itemDescription": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "period of Japanese history, 1333–1336"
+       },
+       "article": {
+        "type": "uri",
+        "value": "https://en.wikipedia.org/wiki/Kenmu_Restoration"
+       }
+      },
+      {
+       "item": {
+        "type": "uri",
+        "value": "http://www.wikidata.org/entity/Q751907"
+       },
+       "itemLabel": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "Heian-kyō"
+       },
+       "lat": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#double",
+        "type": "literal",
+        "value": "35"
+       },
+       "lon": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#double",
+        "type": "literal",
+        "value": "135.76667"
+       },
+       "sitelinks": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+        "type": "literal",
+        "value": "36"
+       },
+       "types": {
+        "type": "literal",
+        "value": "capital city wall|former capital|planned community|capital of Japan"
+       },
+       "itemDescription": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "former name of Kyoto, capital of Japan 794–1868"
+       },
+       "article": {
+        "type": "uri",
+        "value": "https://en.wikipedia.org/wiki/Heian-ky%C5%8D"
+       }
+      },
+      {
+       "item": {
+        "type": "uri",
+        "value": "http://www.wikidata.org/entity/Q728081"
+       },
+       "itemLabel": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "Kyoto Municipal Subway"
+       },
+       "lat": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#double",
+        "type": "literal",
+        "value": "35.01161"
+       },
+       "lon": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#double",
+        "type": "literal",
+        "value": "135.76811"
+       },
+       "sitelinks": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+        "type": "literal",
+        "value": "36"
+       },
+       "types": {
+        "type": "literal",
+        "value": "rapid transit"
+       },
+       "itemDescription": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "The rapid transit system of Kyoto, Japan"
+       },
+       "article": {
+        "type": "uri",
+        "value": "https://en.wikipedia.org/wiki/Kyoto_Municipal_Subway"
+       }
+      },
+      {
+       "item": {
+        "type": "uri",
+        "value": "http://www.wikidata.org/entity/Q801046"
+       },
+       "itemLabel": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "Kyōto Station"
+       },
+       "lat": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#double",
+        "type": "literal",
+        "value": "34.98556"
+       },
+       "lon": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#double",
+        "type": "literal",
+        "value": "135.75861"
+       },
+       "sitelinks": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+        "type": "literal",
+        "value": "34"
+       },
+       "types": {
+        "type": "literal",
+        "value": "central station|interchange station|railway station"
+       },
+       "itemDescription": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "railway station and metro station in Kyōto, Kyōto Prefecture, Japan"
+       },
+       "article": {
+        "type": "uri",
+        "value": "https://en.wikipedia.org/wiki/Ky%C5%8Dto_Station"
+       }
+      },
+      {
+       "item": {
+        "type": "uri",
+        "value": "http://www.wikidata.org/entity/Q257473"
+       },
+       "itemLabel": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "Ginkaku-ji Temple"
+       },
+       "lat": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#double",
+        "type": "literal",
+        "value": "35.02667"
+       },
+       "lon": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#double",
+        "type": "literal",
+        "value": "135.79833"
+       },
+       "sitelinks": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+        "type": "literal",
+        "value": "33"
+       },
+       "types": {
+        "type": "literal",
+        "value": "Buddhist temple|Japanese garden"
+       },
+       "itemDescription": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "temple in Sakyo ward of Kyoto, Japan"
+       },
+       "article": {
+        "type": "uri",
+        "value": "https://en.wikipedia.org/wiki/Ginkaku-ji"
+       }
+      },
+      {
+       "item": {
+        "type": "uri",
+        "value": "http://www.wikidata.org/entity/Q1202239"
+       },
+       "itemLabel": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "Kyoto Imperial Palace"
+       },
+       "lat": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#double",
+        "type": "literal",
+        "value": "35.02528"
+       },
+       "lon": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#double",
+        "type": "literal",
+        "value": "135.76222"
+       },
+       "sitelinks": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+        "type": "literal",
+        "value": "33"
+       },
+       "types": {
+        "type": "literal",
+        "value": "royal palace|Japanese Imperial Facilities|gosho"
+       },
+       "itemDescription": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "former imperial palace"
+       },
+       "article": {
+        "type": "uri",
+        "value": "https://en.wikipedia.org/wiki/Kyoto_Imperial_Palace"
+       }
+      },
+      {
+       "item": {
+        "type": "uri",
+        "value": "http://www.wikidata.org/entity/Q1152190"
+       },
+       "itemLabel": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "Ritsumeikan University"
+       },
+       "lat": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#double",
+        "type": "literal",
+        "value": "35.03258"
+       },
+       "lon": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#double",
+        "type": "literal",
+        "value": "135.72404"
+       },
+       "sitelinks": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+        "type": "literal",
+        "value": "33"
+       },
+       "types": {
+        "type": "literal",
+        "value": "university"
+       },
+       "itemDescription": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "private university in Kyoto, Japan"
+       },
+       "article": {
+        "type": "uri",
+        "value": "https://en.wikipedia.org/wiki/Ritsumeikan_University"
+       }
+      },
+      {
+       "item": {
+        "type": "uri",
+        "value": "http://www.wikidata.org/entity/Q587371"
+       },
+       "itemLabel": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "Ryōan-ji Temple"
+       },
+       "lat": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#double",
+        "type": "literal",
+        "value": "35.03444"
+       },
+       "lon": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#double",
+        "type": "literal",
+        "value": "135.71833"
+       },
+       "sitelinks": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+        "type": "literal",
+        "value": "32"
+       },
+       "types": {
+        "type": "literal",
+        "value": "Buddhist temple"
+       },
+       "itemDescription": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "temple in Kyoto, Japan"
+       },
+       "article": {
+        "type": "uri",
+        "value": "https://en.wikipedia.org/wiki/Ry%C5%8Dan-ji"
+       }
+      },
+      {
+       "item": {
+        "type": "uri",
+        "value": "http://www.wikidata.org/entity/Q917195"
+       },
+       "itemLabel": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "Enryaku-ji Temple"
+       },
+       "lat": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#double",
+        "type": "literal",
+        "value": "35.07056"
+       },
+       "lon": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#double",
+        "type": "literal",
+        "value": "135.84111"
+       },
+       "sitelinks": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+        "type": "literal",
+        "value": "32"
+       },
+       "types": {
+        "type": "literal",
+        "value": "Buddhist temple"
+       },
+       "itemDescription": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "Buddhist temple in Shiga Prefecture, Japan"
+       },
+       "article": {
+        "type": "uri",
+        "value": "https://en.wikipedia.org/wiki/Enryaku-ji"
+       }
+      },
+      {
+       "item": {
+        "type": "uri",
+        "value": "http://www.wikidata.org/entity/Q926312"
+       },
+       "itemLabel": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "Gion"
+       },
+       "lat": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#double",
+        "type": "literal",
+        "value": "35.00349"
+       },
+       "lon": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#double",
+        "type": "literal",
+        "value": "135.77505"
+       },
+       "sitelinks": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+        "type": "literal",
+        "value": "32"
+       },
+       "types": {
+        "type": "literal",
+        "value": "monzenmachi|hanamachi|neighborhood"
+       },
+       "itemDescription": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "neighborhood in Kyoto, Japan"
+       },
+       "article": {
+        "type": "uri",
+        "value": "https://en.wikipedia.org/wiki/Gion"
+       }
+      },
+      {
+       "item": {
+        "type": "uri",
+        "value": "http://www.wikidata.org/entity/Q1046403"
+       },
+       "itemLabel": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "Tō-ji Temple"
+       },
+       "lat": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#double",
+        "type": "literal",
+        "value": "34.98056"
+       },
+       "lon": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#double",
+        "type": "literal",
+        "value": "135.74778"
+       },
+       "sitelinks": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+        "type": "literal",
+        "value": "30"
+       },
+       "types": {
+        "type": "literal",
+        "value": "kanji|Buddhist temple"
+       },
+       "itemDescription": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "building in Kyoto Prefecture, Japan"
+       },
+       "article": {
+        "type": "uri",
+        "value": "https://en.wikipedia.org/wiki/T%C5%8D-ji"
+       }
+      },
+      {
+       "item": {
+        "type": "uri",
+        "value": "http://www.wikidata.org/entity/Q1013399"
+       },
+       "itemLabel": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "Nijō Castle"
+       },
+       "lat": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#double",
+        "type": "literal",
+        "value": "35.01417"
+       },
+       "lon": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#double",
+        "type": "literal",
+        "value": "135.7475"
+       },
+       "sitelinks": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+        "type": "literal",
+        "value": "29"
+       },
+       "types": {
+        "type": "literal",
+        "value": "hirajiro|Japanese castle"
+       },
+       "itemDescription": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "castle in Kyoto, Japan"
+       },
+       "article": {
+        "type": "uri",
+        "value": "https://en.wikipedia.org/wiki/Nij%C5%8D_Castle"
+       }
+      },
+      {
+       "item": {
+        "type": "uri",
+        "value": "http://www.wikidata.org/entity/Q1321824"
+       },
+       "itemLabel": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "Kamigyō-ku"
+       },
+       "lat": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#double",
+        "type": "literal",
+        "value": "35.02972"
+       },
+       "lon": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#double",
+        "type": "literal",
+        "value": "135.75667"
+       },
+       "sitelinks": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+        "type": "literal",
+        "value": "28"
+       },
+       "types": {
+        "type": "literal",
+        "value": "ward of Japan"
+       },
+       "itemDescription": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "ward of Kyoto"
+       },
+       "article": {
+        "type": "uri",
+        "value": "https://en.wikipedia.org/wiki/Kamigy%C5%8D-ku"
+       }
+      },
+      {
+       "item": {
+        "type": "uri",
+        "value": "http://www.wikidata.org/entity/Q385141"
+       },
+       "itemLabel": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "Heian Jingū"
+       },
+       "lat": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#double",
+        "type": "literal",
+        "value": "35.01667"
+       },
+       "lon": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#double",
+        "type": "literal",
+        "value": "135.78222"
+       },
+       "sitelinks": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+        "type": "literal",
+        "value": "28"
+       },
+       "types": {
+        "type": "literal",
+        "value": "jingū|Shinto shrine|chokusaisha"
+       },
+       "itemDescription": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "Shinto shrine in Kyoto Prefecture, Japan"
+       },
+       "article": {
+        "type": "uri",
+        "value": "https://en.wikipedia.org/wiki/Heian_Shrine"
+       }
+      },
+      {
+       "item": {
+        "type": "uri",
+        "value": "http://www.wikidata.org/entity/Q580186"
+       },
+       "itemLabel": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "Ukyō Ward"
+       },
+       "lat": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#double",
+        "type": "literal",
+        "value": "35.01017"
+       },
+       "lon": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#double",
+        "type": "literal",
+        "value": "135.71603"
+       },
+       "sitelinks": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+        "type": "literal",
+        "value": "28"
+       },
+       "types": {
+        "type": "literal",
+        "value": "ward of Japan"
+       },
+       "itemDescription": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "one of the eleven wards of the city of Kyoto"
+       },
+       "article": {
+        "type": "uri",
+        "value": "https://en.wikipedia.org/wiki/Uky%C5%8D-ku"
+       }
+      },
+      {
+       "item": {
+        "type": "uri",
+        "value": "http://www.wikidata.org/entity/Q921088"
+       },
+       "itemLabel": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "Doshisha University"
+       },
+       "lat": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#double",
+        "type": "literal",
+        "value": "35.02974"
+       },
+       "lon": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#double",
+        "type": "literal",
+        "value": "135.76073"
+       },
+       "sitelinks": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+        "type": "literal",
+        "value": "28"
+       },
+       "types": {
+        "type": "literal",
+        "value": "private university"
+       },
+       "itemDescription": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "private university in Kyoto, Japan"
+       },
+       "article": {
+        "type": "uri",
+        "value": "https://en.wikipedia.org/wiki/Doshisha_University"
+       }
+      },
+      {
+       "item": {
+        "type": "uri",
+        "value": "http://www.wikidata.org/entity/Q700448"
+       },
+       "itemLabel": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "Kamigamo Shrine"
+       },
+       "lat": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#double",
+        "type": "literal",
+        "value": "35.06051"
+       },
+       "lon": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#double",
+        "type": "literal",
+        "value": "135.75275"
+       },
+       "sitelinks": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+        "type": "literal",
+        "value": "27"
+       },
+       "types": {
+        "type": "literal",
+        "value": "Shrines receiving Tsukinami-sai and Niiname-sai and Ainame-sai offerings|Shikinaisha|Kamo shrine|Shikinai Supershrine|Shikinai Subshrine|Shinto shrine"
+       },
+       "itemDescription": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "Shinto shrine in Kita-ku, Kyōto, Japan"
+       },
+       "article": {
+        "type": "uri",
+        "value": "https://en.wikipedia.org/wiki/Kamigamo_Shrine"
+       }
+      },
+      {
+       "item": {
+        "type": "uri",
+        "value": "http://www.wikidata.org/entity/Q304501"
+       },
+       "itemLabel": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "Heian Palace"
+       },
+       "lat": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#double",
+        "type": "literal",
+        "value": "35.01361"
+       },
+       "lon": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#double",
+        "type": "literal",
+        "value": "135.74222"
+       },
+       "sitelinks": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+        "type": "literal",
+        "value": "26"
+       },
+       "types": {
+        "type": "literal",
+        "value": "royal palace"
+       },
+       "itemDescription": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "Imperial palace in the capital of Japan"
+       },
+       "article": {
+        "type": "uri",
+        "value": "https://en.wikipedia.org/wiki/Heian_Palace"
+       }
+      },
+      {
+       "item": {
+        "type": "uri",
+        "value": "http://www.wikidata.org/entity/Q1196273"
+       },
+       "itemLabel": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "Fushimi Castle"
+       },
+       "lat": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#double",
+        "type": "literal",
+        "value": "34.9395"
+       },
+       "lon": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#double",
+        "type": "literal",
+        "value": "135.77686"
+       },
+       "sitelinks": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+        "type": "literal",
+        "value": "26"
+       },
+       "types": {
+        "type": "literal",
+        "value": "Japanese castle"
+       },
+       "itemDescription": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "Japanese castle"
+       },
+       "article": {
+        "type": "uri",
+        "value": "https://en.wikipedia.org/wiki/Fushimi_Castle"
+       }
+      },
+      {
+       "item": {
+        "type": "uri",
+        "value": "http://www.wikidata.org/entity/Q842357"
+       },
+       "itemLabel": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "Hōgen rebellion"
+       },
+       "lat": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#double",
+        "type": "literal",
+        "value": "35.0117"
+       },
+       "lon": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#double",
+        "type": "literal",
+        "value": "135.768"
+       },
+       "sitelinks": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+        "type": "literal",
+        "value": "26"
+       },
+       "types": {
+        "type": "literal",
+        "value": "war of succession|civil war"
+       },
+       "itemDescription": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "civil war in Japan (1156–1156)"
+       },
+       "article": {
+        "type": "uri",
+        "value": "https://en.wikipedia.org/wiki/H%C5%8Dgen_rebellion"
+       }
+      },
+      {
+       "item": {
+        "type": "uri",
+        "value": "http://www.wikidata.org/entity/Q169598"
+       },
+       "itemLabel": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "Honnō-ji Incident"
+       },
+       "lat": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#double",
+        "type": "literal",
+        "value": "35.00583"
+       },
+       "lon": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#double",
+        "type": "literal",
+        "value": "135.75389"
+       },
+       "sitelinks": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+        "type": "literal",
+        "value": "25"
+       },
+       "types": {
+        "type": "literal",
+        "value": "betrayal|coup d'état"
+       },
+       "itemDescription": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "forced suicide of Oda Nobunaga at the hands of traitor Akechi Mitsuhide"
+       },
+       "article": {
+        "type": "uri",
+        "value": "https://en.wikipedia.org/wiki/Honn%C5%8D-ji_Incident"
+       }
+      },
+      {
+       "item": {
+        "type": "uri",
+        "value": "http://www.wikidata.org/entity/Q147286"
+       },
+       "itemLabel": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "Kyoto National Museum"
+       },
+       "lat": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#double",
+        "type": "literal",
+        "value": "34.98999"
+       },
+       "lon": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#double",
+        "type": "literal",
+        "value": "135.77312"
+       },
+       "sitelinks": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+        "type": "literal",
+        "value": "25"
+       },
+       "types": {
+        "type": "literal",
+        "value": "national museum"
+       },
+       "itemDescription": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "art museum in Japan"
+       },
+       "article": {
+        "type": "uri",
+        "value": "https://en.wikipedia.org/wiki/Kyoto_National_Museum"
+       }
+      },
+      {
+       "item": {
+        "type": "uri",
+        "value": "http://www.wikidata.org/entity/Q1193959"
+       },
+       "itemLabel": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "Battle of Toba-Fushimi"
+       },
+       "lat": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#double",
+        "type": "literal",
+        "value": "35.01167"
+       },
+       "lon": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#double",
+        "type": "literal",
+        "value": "135.76806"
+       },
+       "sitelinks": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+        "type": "literal",
+        "value": "25"
+       },
+       "types": {
+        "type": "literal",
+        "value": "battle"
+       },
+       "itemDescription": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "1868 battle"
+       },
+       "article": {
+        "type": "uri",
+        "value": "https://en.wikipedia.org/wiki/Battle_of_Toba%E2%80%93Fushimi"
+       }
+      },
+      {
+       "item": {
+        "type": "uri",
+        "value": "http://www.wikidata.org/entity/Q1052803"
+       },
+       "itemLabel": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "Nagaoka-kyō"
+       },
+       "lat": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#double",
+        "type": "literal",
+        "value": "34.9432"
+       },
+       "lon": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#double",
+        "type": "literal",
+        "value": "135.70323"
+       },
+       "sitelinks": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+        "type": "literal",
+        "value": "25"
+       },
+       "types": {
+        "type": "literal",
+        "value": "capital city wall|archaeological site|capital of Japan"
+       },
+       "itemDescription": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "human settlement in Japan"
+       },
+       "article": {
+        "type": "uri",
+        "value": "https://en.wikipedia.org/wiki/Nagaoka-ky%C5%8D"
+       }
+      },
+      {
+       "item": {
+        "type": "uri",
+        "value": "http://www.wikidata.org/entity/Q1154970"
+       },
+       "itemLabel": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "Kita-ku"
+       },
+       "lat": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#double",
+        "type": "literal",
+        "value": "35.04111"
+       },
+       "lon": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#double",
+        "type": "literal",
+        "value": "135.75417"
+       },
+       "sitelinks": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+        "type": "literal",
+        "value": "25"
+       },
+       "types": {
+        "type": "literal",
+        "value": "ward of Japan"
+       },
+       "itemDescription": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "ward of Kyoto"
+       },
+       "article": {
+        "type": "uri",
+        "value": "https://en.wikipedia.org/wiki/Kita-ku,_Kyoto"
+       }
+      },
+      {
+       "item": {
+        "type": "uri",
+        "value": "http://www.wikidata.org/entity/Q1202871"
+       },
+       "itemLabel": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "Ninna-ji Temple"
+       },
+       "lat": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#double",
+        "type": "literal",
+        "value": "35.03111"
+       },
+       "lon": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#double",
+        "type": "literal",
+        "value": "135.71389"
+       },
+       "sitelinks": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+        "type": "literal",
+        "value": "25"
+       },
+       "types": {
+        "type": "literal",
+        "value": "monzeki|chokugan-ji|Buddhist temple"
+       },
+       "itemDescription": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "Buddhist temple in Kyoto, Japan"
+       },
+       "article": {
+        "type": "uri",
+        "value": "https://en.wikipedia.org/wiki/Ninna-ji"
+       }
+      },
+      {
+       "item": {
+        "type": "uri",
+        "value": "http://www.wikidata.org/entity/Q692714"
+       },
+       "itemLabel": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "Yasaka Shrine"
+       },
+       "lat": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#double",
+        "type": "literal",
+        "value": "35.00364"
+       },
+       "lon": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#double",
+        "type": "literal",
+        "value": "135.77853"
+       },
+       "sitelinks": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+        "type": "literal",
+        "value": "24"
+       },
+       "types": {
+        "type": "literal",
+        "value": "Yasaka shrine|Gion shrine|kokushi genzaisha|Shinto shrine"
+       },
+       "itemDescription": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "Shinto shrine in Kyoto, Japan"
+       },
+       "article": {
+        "type": "uri",
+        "value": "https://en.wikipedia.org/wiki/Yasaka_Shrine"
+       }
+      },
+      {
+       "item": {
+        "type": "uri",
+        "value": "http://www.wikidata.org/entity/Q150001"
+       },
+       "itemLabel": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "Intelligent Systems"
+       },
+       "lat": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#double",
+        "type": "literal",
+        "value": "34.9686"
+       },
+       "lon": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#double",
+        "type": "literal",
+        "value": "135.75017"
+       },
+       "sitelinks": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+        "type": "literal",
+        "value": "23"
+       },
+       "types": {
+        "type": "literal",
+        "value": "video game developer"
+       },
+       "itemDescription": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "Japanese first-party video game developer and partner of Nintendo"
+       },
+       "article": {
+        "type": "uri",
+        "value": "https://en.wikipedia.org/wiki/Intelligent_Systems"
+       }
+      },
+      {
+       "item": {
+        "type": "uri",
+        "value": "http://www.wikidata.org/entity/Q1157535"
+       },
+       "itemLabel": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "Daigo-ji Temple"
+       },
+       "lat": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#double",
+        "type": "literal",
+        "value": "34.95111"
+       },
+       "lon": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#double",
+        "type": "literal",
+        "value": "135.81944"
+       },
+       "sitelinks": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+        "type": "literal",
+        "value": "23"
+       },
+       "types": {
+        "type": "literal",
+        "value": "pentad|chokugan-ji|Buddhist temple"
+       },
+       "itemDescription": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "Shingon Buddhist temple in Fushimi-ku, Kyoto, Japan"
+       },
+       "article": {
+        "type": "uri",
+        "value": "https://en.wikipedia.org/wiki/Daigo-ji"
+       }
+      },
+      {
+       "item": {
+        "type": "uri",
+        "value": "http://www.wikidata.org/entity/Q1075455"
+       },
+       "itemLabel": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "Nakagyō Ward"
+       },
+       "lat": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#double",
+        "type": "literal",
+        "value": "35.01"
+       },
+       "lon": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#double",
+        "type": "literal",
+        "value": "135.75139"
+       },
+       "sitelinks": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+        "type": "literal",
+        "value": "23"
+       },
+       "types": {
+        "type": "literal",
+        "value": "ward of Japan"
+       },
+       "itemDescription": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "ward of Kyoto"
+       },
+       "article": {
+        "type": "uri",
+        "value": "https://en.wikipedia.org/wiki/Nakagy%C5%8D-ku"
+       }
+      },
+      {
+       "item": {
+        "type": "uri",
+        "value": "http://www.wikidata.org/entity/Q1154588"
+       },
+       "itemLabel": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "Nishikyō Ward"
+       },
+       "lat": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#double",
+        "type": "literal",
+        "value": "34.98504"
+       },
+       "lon": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#double",
+        "type": "literal",
+        "value": "135.69328"
+       },
+       "sitelinks": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+        "type": "literal",
+        "value": "23"
+       },
+       "types": {
+        "type": "literal",
+        "value": "ward of Japan"
+       },
+       "itemDescription": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "ward of Kyoto"
+       },
+       "article": {
+        "type": "uri",
+        "value": "https://en.wikipedia.org/wiki/Nishiky%C5%8D-ku"
+       }
+      },
+      {
+       "item": {
+        "type": "uri",
+        "value": "http://www.wikidata.org/entity/Q2166743"
+       },
+       "itemLabel": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "Tōfuku-ji Temple"
+       },
+       "lat": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#double",
+        "type": "literal",
+        "value": "34.97571"
+       },
+       "lon": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#double",
+        "type": "literal",
+        "value": "135.77368"
+       },
+       "sitelinks": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+        "type": "literal",
+        "value": "23"
+       },
+       "types": {
+        "type": "literal",
+        "value": "Buddhist temple|educational institution"
+       },
+       "itemDescription": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "Buddhist temple in Kyoto Prefecture, Japan"
+       },
+       "article": {
+        "type": "uri",
+        "value": "https://en.wikipedia.org/wiki/T%C5%8Dfuku-ji"
+       }
+      },
+      {
+       "item": {
+        "type": "uri",
+        "value": "http://www.wikidata.org/entity/Q1516753"
+       },
+       "itemLabel": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "Saihō-ji Temple"
+       },
+       "lat": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#double",
+        "type": "literal",
+        "value": "34.9925"
+       },
+       "lon": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#double",
+        "type": "literal",
+        "value": "135.68417"
+       },
+       "sitelinks": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+        "type": "literal",
+        "value": "22"
+       },
+       "types": {
+        "type": "literal",
+        "value": "Buddhist temple|memorial|Japanese garden"
+       },
+       "itemDescription": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "Rinzai Zen Buddhist temple located in Matsuo, Japan"
+       },
+       "article": {
+        "type": "uri",
+        "value": "https://en.wikipedia.org/wiki/Saih%C5%8D-ji_(Kyoto)"
+       }
+      },
+      {
+       "item": {
+        "type": "uri",
+        "value": "http://www.wikidata.org/entity/Q653319"
+       },
+       "itemLabel": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "Sanjūsangen-dō Temple"
+       },
+       "lat": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#double",
+        "type": "literal",
+        "value": "34.98788"
+       },
+       "lon": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#double",
+        "type": "literal",
+        "value": "135.77171"
+       },
+       "sitelinks": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+        "type": "literal",
+        "value": "22"
+       },
+       "types": {
+        "type": "literal",
+        "value": "main hall|Buddhist temple"
+       },
+       "itemDescription": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "Buddhist temple in Kyoto, Japan"
+       },
+       "article": {
+        "type": "uri",
+        "value": "https://en.wikipedia.org/wiki/Sanj%C5%ABsangen-d%C5%8D"
+       }
+      },
+      {
+       "item": {
+        "type": "uri",
+        "value": "http://www.wikidata.org/entity/Q701620"
+       },
+       "itemLabel": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "Shimogamo Shrine"
+       },
+       "lat": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#double",
+        "type": "literal",
+        "value": "35.03907"
+       },
+       "lon": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#double",
+        "type": "literal",
+        "value": "135.77301"
+       },
+       "sitelinks": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+        "type": "literal",
+        "value": "22"
+       },
+       "types": {
+        "type": "literal",
+        "value": "Shrines receiving Tsukinami-sai and Niiname-sai and Ainame-sai offerings|Shikinaisha|Kamo shrine|Shikinai Supershrine|Shikinai Subshrine|Shinto shrine"
+       },
+       "itemDescription": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "Shinto shrine in Sakyō-ku, Kyōto, Japan"
+       },
+       "article": {
+        "type": "uri",
+        "value": "https://en.wikipedia.org/wiki/Shimogamo_Shrine"
+       }
+      },
+      {
+       "item": {
+        "type": "uri",
+        "value": "http://www.wikidata.org/entity/Q1077022"
+       },
+       "itemLabel": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "Shimogyō-ku"
+       },
+       "lat": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#double",
+        "type": "literal",
+        "value": "34.9875"
+       },
+       "lon": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#double",
+        "type": "literal",
+        "value": "135.75556"
+       },
+       "sitelinks": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+        "type": "literal",
+        "value": "22"
+       },
+       "types": {
+        "type": "literal",
+        "value": "ward of Japan"
+       },
+       "itemDescription": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "ward of Kyoto"
+       },
+       "article": {
+        "type": "uri",
+        "value": "https://en.wikipedia.org/wiki/Shimogy%C5%8D-ku"
+       }
+      },
+      {
+       "item": {
+        "type": "uri",
+        "value": "http://www.wikidata.org/entity/Q1089767"
+       },
+       "itemLabel": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "Nanzen-ji Temple"
+       },
+       "lat": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#double",
+        "type": "literal",
+        "value": "35.01111"
+       },
+       "lon": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#double",
+        "type": "literal",
+        "value": "135.79417"
+       },
+       "sitelinks": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+        "type": "literal",
+        "value": "22"
+       },
+       "types": {
+        "type": "literal",
+        "value": "chokugan-ji|Buddhist temple"
+       },
+       "itemDescription": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "building in Kyoto Prefecture, Japan"
+       },
+       "article": {
+        "type": "uri",
+        "value": "https://en.wikipedia.org/wiki/Nanzen-ji"
+       }
+      },
+      {
+       "item": {
+        "type": "uri",
+        "value": "http://www.wikidata.org/entity/Q1154649"
+       },
+       "itemLabel": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "Minami-ku"
+       },
+       "lat": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#double",
+        "type": "literal",
+        "value": "34.97667"
+       },
+       "lon": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#double",
+        "type": "literal",
+        "value": "135.74667"
+       },
+       "sitelinks": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+        "type": "literal",
+        "value": "22"
+       },
+       "types": {
+        "type": "literal",
+        "value": "ward of Japan"
+       },
+       "itemDescription": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "ward of Kyoto"
+       },
+       "article": {
+        "type": "uri",
+        "value": "https://en.wikipedia.org/wiki/Minami-ku,_Kyoto"
+       }
+      },
+      {
+       "item": {
+        "type": "uri",
+        "value": "http://www.wikidata.org/entity/Q23579173"
+       },
+       "itemLabel": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "Bamboo Forest"
+       },
+       "lat": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#double",
+        "type": "literal",
+        "value": "35.00946"
+       },
+       "lon": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#double",
+        "type": "literal",
+        "value": "135.66677"
+       },
+       "sitelinks": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+        "type": "literal",
+        "value": "22"
+       },
+       "types": {
+        "type": "literal",
+        "value": "bamboo grove"
+       },
+       "itemDescription": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "Bamboo forest in Arashiyama, Kyoto"
+       },
+       "article": {
+        "type": "uri",
+        "value": "https://en.wikipedia.org/wiki/Bamboo_Forest_(Kyoto)"
+       }
+      },
+      {
+       "item": {
+        "type": "uri",
+        "value": "http://www.wikidata.org/entity/Q1201304"
+       },
+       "itemLabel": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "Kyoto Tower"
+       },
+       "lat": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#double",
+        "type": "literal",
+        "value": "34.9875"
+       },
+       "lon": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#double",
+        "type": "literal",
+        "value": "135.75917"
+       },
+       "sitelinks": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+        "type": "literal",
+        "value": "21"
+       },
+       "types": {
+        "type": "literal",
+        "value": "observation tower"
+       },
+       "itemDescription": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "observation tower in Kyoto, Japan"
+       },
+       "article": {
+        "type": "uri",
+        "value": "https://en.wikipedia.org/wiki/Kyoto_Tower"
+       }
+      },
+      {
+       "item": {
+        "type": "uri",
+        "value": "http://www.wikidata.org/entity/Q1321832"
+       },
+       "itemLabel": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "Sakyō-ku"
+       },
+       "lat": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#double",
+        "type": "literal",
+        "value": "35.04833"
+       },
+       "lon": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#double",
+        "type": "literal",
+        "value": "135.77833"
+       },
+       "sitelinks": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+        "type": "literal",
+        "value": "21"
+       },
+       "types": {
+        "type": "literal",
+        "value": "ward of Japan"
+       },
+       "itemDescription": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "ward of Kyoto"
+       },
+       "article": {
+        "type": "uri",
+        "value": "https://en.wikipedia.org/wiki/Saky%C5%8D-ku"
+       }
+      },
+      {
+       "item": {
+        "type": "uri",
+        "value": "http://www.wikidata.org/entity/Q1372308"
+       },
+       "itemLabel": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "Jōkyū War"
+       },
+       "lat": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#double",
+        "type": "literal",
+        "value": "35.01167"
+       },
+       "lon": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#double",
+        "type": "literal",
+        "value": "135.76833"
+       },
+       "sitelinks": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+        "type": "literal",
+        "value": "21"
+       },
+       "types": {
+        "type": "literal",
+        "value": "civil war"
+       },
+       "itemDescription": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "Japanese civil war (1221) between Retired Emperor Go-Toba and the Hōjō clan, regents of the Kamakura shogunate"
+       },
+       "article": {
+        "type": "uri",
+        "value": "https://en.wikipedia.org/wiki/J%C5%8Dky%C5%AB_War"
+       }
+      },
+      {
+       "item": {
+        "type": "uri",
+        "value": "http://www.wikidata.org/entity/Q901256"
+       },
+       "itemLabel": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "Daitoku-ji Temple"
+       },
+       "lat": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#double",
+        "type": "literal",
+        "value": "35.04389"
+       },
+       "lon": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#double",
+        "type": "literal",
+        "value": "135.74611"
+       },
+       "sitelinks": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+        "type": "literal",
+        "value": "20"
+       },
+       "types": {
+        "type": "literal",
+        "value": "chokugan-ji|Buddhist temple"
+       },
+       "itemDescription": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "Zen Buddhist temple in Kyoto, Japan"
+       },
+       "article": {
+        "type": "uri",
+        "value": "https://en.wikipedia.org/wiki/Daitoku-ji"
+       }
+      },
+      {
+       "item": {
+        "type": "uri",
+        "value": "http://www.wikidata.org/entity/Q1759226"
+       },
+       "itemLabel": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "Tenryū-ji Temple"
+       },
+       "lat": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#double",
+        "type": "literal",
+        "value": "35.01599"
+       },
+       "lon": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#double",
+        "type": "literal",
+        "value": "135.67379"
+       },
+       "sitelinks": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+        "type": "literal",
+        "value": "20"
+       },
+       "types": {
+        "type": "literal",
+        "value": "Buddhist temple|Japanese garden"
+       },
+       "itemDescription": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "temple in Ukyō-ku, Kyoto Prefecture, Japan"
+       },
+       "article": {
+        "type": "uri",
+        "value": "https://en.wikipedia.org/wiki/Tenry%C5%AB-ji"
+       }
+      },
+      {
+       "item": {
+        "type": "uri",
+        "value": "http://www.wikidata.org/entity/Q1076993"
+       },
+       "itemLabel": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "Yamashina-ku"
+       },
+       "lat": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#double",
+        "type": "literal",
+        "value": "34.9725"
+       },
+       "lon": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#double",
+        "type": "literal",
+        "value": "135.81361"
+       },
+       "sitelinks": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+        "type": "literal",
+        "value": "20"
+       },
+       "types": {
+        "type": "literal",
+        "value": "ward of Japan"
+       },
+       "itemDescription": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "ward of Kyoto"
+       },
+       "article": {
+        "type": "uri",
+        "value": "https://en.wikipedia.org/wiki/Yamashina-ku"
+       }
+      },
+      {
+       "item": {
+        "type": "uri",
+        "value": "http://www.wikidata.org/entity/Q626535"
+       },
+       "itemLabel": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "Honnō-ji Temple"
+       },
+       "lat": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#double",
+        "type": "literal",
+        "value": "35.01029"
+       },
+       "lon": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#double",
+        "type": "literal",
+        "value": "135.76828"
+       },
+       "sitelinks": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+        "type": "literal",
+        "value": "20"
+       },
+       "types": {
+        "type": "literal",
+        "value": "Buddhist temple"
+       },
+       "itemDescription": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "Buddhist temple in Kyoto, Japan"
+       },
+       "article": {
+        "type": "uri",
+        "value": "https://en.wikipedia.org/wiki/Honn%C5%8D-ji"
+       }
+      },
+      {
+       "item": {
+        "type": "uri",
+        "value": "http://www.wikidata.org/entity/Q986750"
+       },
+       "itemLabel": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "Kōzan-ji Temple"
+       },
+       "lat": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#double",
+        "type": "literal",
+        "value": "35.06014"
+       },
+       "lon": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#double",
+        "type": "literal",
+        "value": "135.67856"
+       },
+       "sitelinks": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+        "type": "literal",
+        "value": "20"
+       },
+       "types": {
+        "type": "literal",
+        "value": "Buddhist temple"
+       },
+       "itemDescription": {
+        "xml:lang": "en",
+        "type": "literal",
+        "value": "building in Kyoto Prefecture, Japan"
+       },
+       "article": {
+        "type": "uri",
+        "value": "https://en.wikipedia.org/wiki/K%C5%8Dzan-ji"
+       }
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

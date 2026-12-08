@@ -1,0 +1,146 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//trip-planner//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Trip to Paris
+BEGIN:VEVENT
+UID:20261214-Paris-out@trip-planner
+DTSTAMP:20261208T040151Z
+DTSTART;TZID=America/New_York:20261214T210000
+DTEND;TZID=Europe/Paris:20261215T102000
+SUMMARY:Flight EWR > CDG (Example Air)
+LOCATION:EWR
+DESCRIPTION:Example Air EX 57 EWR-CDG
+END:VEVENT
+BEGIN:VEVENT
+UID:20261214-Paris-back@trip-planner
+DTSTAMP:20261208T040151Z
+DTSTART;TZID=Europe/Paris:20261219T103000
+DTEND;TZID=America/New_York:20261219T130500
+SUMMARY:Flight CDG > JFK (Demo Airways)
+LOCATION:CDG
+DESCRIPTION:Demo Airways DA 101 CDG-JFK
+END:VEVENT
+BEGIN:VEVENT
+UID:20261214-Paris-2026-12-15-0@trip-planner
+DTSTAMP:20261208T040151Z
+DTSTART;TZID=Europe/Paris:20261215T131000
+DTEND;TZID=Europe/Paris:20261215T161000
+SUMMARY:Louvre Museum
+LOCATION:Louvre Museum
+DESCRIPTION:art and archeology museum in Paris\, France. https://en.wikiped
+ ia.org/wiki/Louvre
+GEO:48.86111;2.33583
+END:VEVENT
+BEGIN:VEVENT
+UID:20261214-Paris-2026-12-16-0@trip-planner
+DTSTAMP:20261208T040151Z
+DTSTART;TZID=Europe/Paris:20261216T094700
+DTEND;TZID=Europe/Paris:20261216T104700
+SUMMARY:place de la Concorde
+LOCATION:place de la Concorde
+DESCRIPTION:square in the 8th arrondissement of Paris\, France. https://en.
+ wikipedia.org/wiki/Place_de_la_Concorde
+GEO:48.86563;2.32124
+END:VEVENT
+BEGIN:VEVENT
+UID:20261214-Paris-2026-12-16-1@trip-planner
+DTSTAMP:20261208T040151Z
+DTSTART;TZID=Europe/Paris:20261216T110300
+DTEND;TZID=Europe/Paris:20261216T120300
+SUMMARY:Eiffel Tower
+LOCATION:Eiffel Tower
+DESCRIPTION:tower located on the Champ de Mars in Paris\, France. https://e
+ n.wikipedia.org/wiki/Eiffel_Tower
+GEO:48.85830;2.29448
+END:VEVENT
+BEGIN:VEVENT
+UID:20261214-Paris-2026-12-16-2@trip-planner
+DTSTAMP:20261208T040151Z
+DTSTART;TZID=Europe/Paris:20261216T133400
+DTEND;TZID=Europe/Paris:20261216T143400
+SUMMARY:Arc de Triomphe
+LOCATION:Arc de Triomphe
+DESCRIPTION:triumphal arch in Paris. https://en.wikipedia.org/wiki/Arc_de_T
+ riomphe
+GEO:48.87378;2.29504
+END:VEVENT
+BEGIN:VEVENT
+UID:20261214-Paris-2026-12-16-3@trip-planner
+DTSTAMP:20261208T040151Z
+DTSTART;TZID=Europe/Paris:20261216T144800
+DTEND;TZID=Europe/Paris:20261216T154800
+SUMMARY:avenue des Champs-Élysées
+LOCATION:avenue des Champs-Élysées
+DESCRIPTION:avenue in Paris\, France. https://en.wikipedia.org/wiki/Champs-
+ %C3%89lys%C3%A9es
+GEO:48.86967;2.30786
+END:VEVENT
+BEGIN:VEVENT
+UID:20261214-Paris-2026-12-17-0@trip-planner
+DTSTAMP:20261208T040151Z
+DTSTART;TZID=Europe/Paris:20261217T095400
+DTEND;TZID=Europe/Paris:20261217T125400
+SUMMARY:Musée d'Orsay
+LOCATION:Musée d'Orsay
+DESCRIPTION:art museum in Paris\, France. https://en.wikipedia.org/wiki/Mus
+ %C3%A9e_d%27Orsay
+GEO:48.85997;2.32653
+END:VEVENT
+BEGIN:VEVENT
+UID:20261214-Paris-2026-12-17-1@trip-planner
+DTSTAMP:20261208T040151Z
+DTSTART;TZID=Europe/Paris:20261217T142100
+DTEND;TZID=Europe/Paris:20261217T155100
+SUMMARY:Luxembourg Palace
+LOCATION:Luxembourg Palace
+DESCRIPTION:seat of the French Senate. https://en.wikipedia.org/wiki/Luxemb
+ ourg_Palace
+GEO:48.84833;2.33750
+END:VEVENT
+BEGIN:VEVENT
+UID:20261214-Paris-2026-12-17-2@trip-planner
+DTSTAMP:20261208T040151Z
+DTSTART;TZID=Europe/Paris:20261217T160200
+DTEND;TZID=Europe/Paris:20261217T164700
+SUMMARY:Panthéon
+LOCATION:Panthéon
+DESCRIPTION:mausoleum in Paris for the most distinguished French people. ht
+ tps://en.wikipedia.org/wiki/Panth%C3%A9on
+GEO:48.84620;2.34611
+END:VEVENT
+BEGIN:VEVENT
+UID:20261214-Paris-2026-12-18-0@trip-planner
+DTSTAMP:20261208T040151Z
+DTSTART;TZID=Europe/Paris:20261218T095500
+DTEND;TZID=Europe/Paris:20261218T112500
+SUMMARY:Père Lachaise Cemetery
+LOCATION:Père Lachaise Cemetery
+DESCRIPTION:cemetery in Paris\, France. https://en.wikipedia.org/wiki/P%C3%
+ A8re_Lachaise_Cemetery
+GEO:48.86111;2.39417
+END:VEVENT
+BEGIN:VEVENT
+UID:20261214-Paris-2026-12-18-1@trip-planner
+DTSTAMP:20261208T040151Z
+DTSTART;TZID=Europe/Paris:20261218T114600
+DTEND;TZID=Europe/Paris:20261218T123100
+SUMMARY:Notre-Dame de Paris
+LOCATION:Notre-Dame de Paris
+DESCRIPTION:cathedral in Paris. https://en.wikipedia.org/wiki/Notre-Dame_de
+ _Paris
+GEO:48.85300;2.34980
+END:VEVENT
+BEGIN:VEVENT
+UID:20261214-Paris-2026-12-18-2@trip-planner
+DTSTAMP:20261208T040151Z
+DTSTART;TZID=Europe/Paris:20261218T134400
+DTEND;TZID=Europe/Paris:20261218T161400
+SUMMARY:Centre Georges Pompidou
+LOCATION:Centre Georges Pompidou
+DESCRIPTION:national cultural center of contemporary art in Paris\, France 
+ (use Q125769482 for the public institution managing the center). https://e
+ n.wikipedia.org/wiki/Centre_Pompidou
+GEO:48.86064;2.35224
+END:VEVENT
+END:VCALENDAR
