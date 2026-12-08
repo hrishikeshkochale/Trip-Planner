@@ -213,3 +213,7 @@ legacy/            the original v1 notebook
 * **v1** (notebook): a Colorado trip, interest ideas and a four-way expense split.
 * **v3** (this version): plans a whole trip anywhere, with live prices, real routes and
   an AI planner. The expense split from v1 lives on in `expenses.py`.
+
+## License
+
+Code: MIT (see `LICENSE`). Bundled airport data is from OurAirports (public domain); recorded demo data keeps its sources' terms (Wikidata CC0, Open-Meteo CC BY 4.0, OpenStreetMap ODbL).
